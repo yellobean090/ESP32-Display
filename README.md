@@ -71,7 +71,7 @@ one-way video mirror, not a real display adapter.
 
 This project uses the **Virtual Display Driver** by **itsmikethetech**
 (an open-source indirect display driver for Windows):
-https://github.com/itsmikethetech/Virtual-Display-Driver
+https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/download/25.7.23/VDD.Control.25.7.23.zip
 
 Install it, add a resolution close to the TFT's aspect ratio if you like,
 and set the new display to **Extend** in Windows display settings.
